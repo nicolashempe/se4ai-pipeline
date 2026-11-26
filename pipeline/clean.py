@@ -16,6 +16,8 @@ def clean_sales(df: pd.DataFrame) -> pd.DataFrame:
   
     df = df.copy()
 
+  
+
     # df["sold_date"] = pd.to_datetime(df["sold_date"], format="%Y-%m-%d")
     # df = df[df["price"] > 10_000]           # drop obvious data-entry errors (price typos)
     df["sold_date"] = pd.to_datetime(
@@ -23,5 +25,10 @@ def clean_sales(df: pd.DataFrame) -> pd.DataFrame:
         format="ISO8601",
         utc=True
     )
+
+    df = df.dropna(subset=["sqft"])
+
+ 
+    df = df[df["price"] > 10_000]
 
     return df
