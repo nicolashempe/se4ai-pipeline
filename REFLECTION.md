@@ -1,6 +1,6 @@
 # Reflection
 
-Name:
+Name: Nicolas Ernesto Hempe Ardila
 
 Answer each question in 2–3 sentences.
 
